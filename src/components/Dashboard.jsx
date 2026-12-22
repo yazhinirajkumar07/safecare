@@ -18,6 +18,7 @@ import HealthStats from "./HealthStats";
 import LiveLocationSOS from "./LiveLocationSOS";
 import DoctorAppointment from "./DoctorAppointment";
 import NotificationCenter from "./NotificationCenter";
+import HardwareMonitor from "./HardwareMonitor";
 
 function Dashboard() {
 
@@ -47,6 +48,10 @@ function Dashboard() {
           <Home
             setActivePage={setActivePage}
           />
+        )}
+
+        {activePage === "hardware" && (
+          <HardwareMonitor />
         )}
 
         {activePage === "health" && (

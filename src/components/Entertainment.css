@@ -552,3 +552,10 @@ gap:18px;
 margin-top:25px;
 
 }
+/* Responsive layout only */
+@media (max-width: 600px){
+  .ent-title h1{font-size:32px;}
+  .ent-grid,.music-grid,.video-grid,.game-grid,.ai-grid,.relax-grid,.family-grid,.challenge-grid,.fun-grid{grid-template-columns:1fr;}
+  .ent-card{padding:18px;}
+  .video-player iframe{width:100%; max-width:100%;}
+}

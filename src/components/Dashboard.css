@@ -441,3 +441,39 @@ width:120px;
 }
 
 }
+/* Responsive layout only */
+@media (max-width: 900px){
+  .dashboard{margin-left:90px; padding:20px; width:calc(100% - 90px);}
+  .topbar{gap:16px;}
+  .topbar-left{min-width:0;}
+  .topbar-left h1{font-size:32px;}
+  .topbar-right{min-width:0; flex-wrap:wrap;}
+  .hero{width:100%; padding:28px;}
+  .dashboard-grid{grid-template-columns:1fr;}
+}
+
+@media (max-width: 600px){
+  .dashboard{margin-left:75px; padding:14px; width:calc(100% - 75px);}
+  .topbar{align-items:stretch; margin-bottom:20px;}
+  .topbar-left h1{font-size:26px;}
+  .topbar-right{gap:8px; width:100%;}
+  .search-box{flex:1; min-width:0; padding:10px 12px;}
+  .search-box input{width:100%; min-width:0;}
+  .notification{width:48px; height:48px; flex:0 0 48px;}
+  .profile{padding:8px 10px; min-width:0;}
+  .profile-avatar{width:44px; height:44px; flex:0 0 44px;}
+  .hero{padding:22px 16px; border-radius:20px;}
+  .hero h1{font-size:30px;}
+  .stats{gap:12px;}
+  .stat-card{padding:16px; gap:12px;}
+  .stat-icon{width:52px; height:52px; flex:0 0 52px;}
+  .quick-grid{gap:12px;}
+  .health-item{gap:10px; flex-wrap:wrap;}
+}
+
+@media (max-width: 380px){
+  .dashboard{margin-left:68px; width:calc(100% - 68px); padding:10px;}
+  .topbar-right{flex-wrap:wrap;}
+  .search-box{order:3; flex-basis:100%;}
+  .profile{flex:1;}
+}

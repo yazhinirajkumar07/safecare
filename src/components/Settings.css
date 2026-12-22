@@ -234,3 +234,10 @@ height:48px;
 }
 
 }
+/* Responsive layout only */
+@media (max-width: 600px){
+  .settings-page{padding:14px;}
+  .settings-page h1{font-size:28px;}
+  .setting-card{gap:12px; padding:16px;}
+  .setting-left{min-width:0;}
+}

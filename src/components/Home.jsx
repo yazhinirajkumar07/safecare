@@ -225,6 +225,15 @@ background:"#f97316"
 
 <button
 className="primary-btn"
+onClick={()=>setActivePage("hardware")}
+>
+
+🔌 Hardware
+
+</button>
+
+<button
+className="primary-btn"
 onClick={()=>setActivePage("medicine")}
 >
 

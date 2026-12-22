@@ -15,7 +15,8 @@ import {
   FaHeart,
   FaCog,
   FaSignOutAlt,
-  FaMusic
+  FaMusic,
+  FaMicrochip
 } from "react-icons/fa";
 
 import "./Sidebar.css";
@@ -41,6 +42,12 @@ function Sidebar({
       icon:<FaHeartbeat/>,
       text:t.health,
       page:"health"
+    },
+
+    {
+      icon:<FaMicrochip/>,
+      text:"Hardware",
+      page:"hardware"
     },
 
     {

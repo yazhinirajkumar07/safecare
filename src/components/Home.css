@@ -35,3 +35,9 @@
     font-size: 70px;
   }
 }
+/* Responsive layout only */
+@media (max-width: 600px){
+  .hero{padding:24px 16px;}
+  .hero h1{font-size:32px;}
+  .hero-icon{font-size:64px;}
+}
